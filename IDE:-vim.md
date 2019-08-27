@@ -25,4 +25,4 @@ It is quite common for rubyists to use [vim-ruby](https://github.com/vim-ruby/vi
 let g:ruby_indent_assignment_style = 'variable'
 ```
 
-[vim-ruby indentation docs](https://github.com/vim-ruby/vim-ruby/blob/master/doc/ft-ruby-indent.txt)
+see also: [vim-ruby indentation docs](https://github.com/vim-ruby/vim-ruby/blob/master/doc/ft-ruby-indent.txt)
