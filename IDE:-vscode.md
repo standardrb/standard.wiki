@@ -24,3 +24,15 @@ You can view the [ruby extension docs](https://github.com/rubyide/vscode-ruby/bl
   }
 }
 ```
+
+5. To enable Standard to fix your code on save, you can use the [Run on Save](https://marketplace.visualstudio.com/items?itemName=emeraldwalk.RunOnSave) extension, configured in your settings.json:
+```json
+"emeraldwalk.runonsave": {
+    "commands": [
+        {
+            "match": "\\.rb$",
+            "cmd": "standardrb --fix"
+        }
+    ]
+}
+```
