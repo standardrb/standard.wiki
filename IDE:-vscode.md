@@ -36,3 +36,7 @@ You can view the [ruby extension docs](https://github.com/rubyide/vscode-ruby/bl
     ]
 }
 ```
+**NOTE:** This will fix every file. To fix only the current file, change the above to:
+```
+"cmd": "standardrb --fix ${file}"
+```
