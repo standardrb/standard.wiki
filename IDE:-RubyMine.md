@@ -1,0 +1,1 @@
+For the [RubyMine](https://www.jetbrains.com/ruby/) IDE, Standard support is built-in by default. See their [official guide](https://www.jetbrains.com/help/ruby/rubocop.html#disable_rubocop) to enable it in the "Editor > Inspections" tab.
