@@ -25,18 +25,13 @@ You can view the [ruby extension docs](https://github.com/rubyide/vscode-ruby/bl
 }
 ```
 
-5. To enable Standard to fix your code on save, you can use the [Run on Save](https://marketplace.visualstudio.com/items?itemName=emeraldwalk.RunOnSave) extension, configured in your settings.json:
+5. To enable Standard to fix your code on save, you can set the editor configuration:
+
 ```json
-"emeraldwalk.runonsave": {
-    "commands": [
-        {
-            "match": "\\.rb$",
-            "cmd": "standardrb --fix"
-        }
-    ]
-}
+"editor.formatOnSave": true,
 ```
-**NOTE:** This will fix every file. To fix only the current file, change the above to:
-```
-"cmd": "standardrb --fix ${file}"
-```
+
+Or, from the GUI preferences:
+
+<img width="932" alt="Screen Shot 2022-08-21 at 12 39 14" src="https://user-images.githubusercontent.com/79303/185801587-858afb06-2c4e-4a0b-b3cd-cee1990e6c9c.png">
+
