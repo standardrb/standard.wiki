@@ -25,7 +25,13 @@ You can view the [ruby extension docs](https://github.com/rubyide/vscode-ruby/bl
 }
 ```
 
-5. To enable Standard to fix your code on save, you can set the editor configuration:
+5. Specify Standard as your preferred Ruby format by setting:
+
+```json
+"ruby.format": "standard"
+```
+
+6. To enable Standard to fix your code on save, you can set the editor configuration:
 
 ```json
 "editor.formatOnSave": true,
