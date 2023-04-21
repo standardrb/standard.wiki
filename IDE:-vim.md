@@ -1,8 +1,36 @@
 # Configuration for VIM
 
-## ALE
+## Use Vim-LSP
 
-The recommended method for running standardrb within vim is with [vim-ale](https://github.com/dense-analysis/ale). 
+The recommended method for running standardrb within vim is with [vim-lsp](https://github.com/prabirshrestha/vim-lsp). 
+
+First install vim-lsp:
+
+```
+$ git clone git@github.com:prabirshrestha/vim-lsp.git $HOME/.vim/pack/github/opt/vim-lsp
+```
+
+Edit your vimrc to first tell Vim to load the vim-lsp plugin:
+
+```vim
+# Tell Vim to find vim-lsp
+packadd vim-lsp
+```
+
+Then, also in your vimrc, teach vim-lsp to execute `standardrb` for Ruby files:
+
+```vim
+# Use standard if available
+if executable('standardrb')
+  au User lsp_setup call lsp#register_server({
+        \ 'name': 'standardrb',
+        \ 'cmd': ['standardrb', '--lsp'],
+        \ 'allowlist': ['ruby'],
+        \ })
+endif
+```
+
+## ALE
 
 To set Standard as your only linter and fixer for Ruby files and thereby preventing conflicts with RuboCop, add these lines to your .vimrc file:
 
