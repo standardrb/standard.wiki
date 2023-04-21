@@ -10,7 +10,7 @@ $ git clone git@github.com:prabirshrestha/vim-lsp.git $HOME/.vim/pack/github/opt
 
 Edit your vimrc to first tell Vim to load the vim-lsp plugin:
 
-```vim
+```
 # Tell Vim to find vim-lsp
 packadd vim-lsp
 ```
