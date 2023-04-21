@@ -2,8 +2,6 @@
 
 The recommended method for running standardrb within vim is with [vim-lsp](https://github.com/prabirshrestha/vim-lsp). 
 
-![Vim LSP demo](https://user-images.githubusercontent.com/3124/233738392-93b0acad-6543-40b7-84ce-e015838c6a83.gif)
-
 First install vim-lsp:
 
 ```
@@ -51,6 +49,7 @@ It is quite common for rubyists to use [vim-ruby](https://github.com/vim-ruby/vi
 
 ```
 let g:ruby_indent_assignment_style = 'variable'
+let g:ruby_indent_hanging_elements = 0
 ```
 
 see also: [vim-ruby indentation docs](https://github.com/vim-ruby/vim-ruby/blob/master/doc/ft-ruby-indent.txt)
