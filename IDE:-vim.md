@@ -1,4 +1,4 @@
-Use Vim-LSP
+## Vim-LSP
 
 The recommended method for running standardrb within vim is with [vim-lsp](https://github.com/prabirshrestha/vim-lsp). 
 
@@ -43,7 +43,7 @@ For automatically fixing on save, add this to your .vimrc:
 let g:ale_fix_on_save = 1
 ```
 
-# vim-ruby
+## vim-ruby
 
 It is quite common for rubyists to use [vim-ruby](https://github.com/vim-ruby/vim-ruby) for ruby-aware syntax highlighting and indentation. However, vim-ruby's default indentation conflicts with standardrb. The following will configure vim-ruby to use the same indentation style as standardrb:
 
