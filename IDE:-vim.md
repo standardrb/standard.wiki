@@ -1,4 +1,4 @@
-## Vim-LSP
+## vim-LSP
 
 The recommended method for running standardrb within vim is with [vim-lsp](https://github.com/prabirshrestha/vim-lsp). 
 
