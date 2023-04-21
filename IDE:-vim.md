@@ -2,6 +2,8 @@
 
 The recommended method for running standardrb within vim is with [vim-lsp](https://github.com/prabirshrestha/vim-lsp). 
 
+![Vim LSP demo](https://user-images.githubusercontent.com/3124/233738392-93b0acad-6543-40b7-84ce-e015838c6a83.gif)
+
 First install vim-lsp:
 
 ```
