@@ -11,7 +11,7 @@ That means this job can be used as part of a merge-blocking PR workflow.
 
 The autofix commits are made via `git commit --fixup` which enables them to be autosquashed during a rebase.
 (see `git-config` [rebase.autoSquash](https://git-scm.com/docs/git-config#Documentation/git-config.txt-rebaseautoSquash) and [pull.rebase](https://git-scm.com/docs/git-config#Documentation/git-config.txt-pullrebase))
-Authorship is attributed to the most recent (`HEAD`) commit's author; with GitHub Actions bot as the committer.
+Authorship is attributed to the most recent (`HEAD`) commit's author; with [GitHub Actions bot](https://api.github.com/users/github-actions%5Bbot%5D) as the committer.
 
 ```yml
 # .github/workflows/format.yml
@@ -43,6 +43,6 @@ jobs:
       - if: failure()
         run: git commit -a --fixup=HEAD --author=. && git push
         env:
-          GIT_COMMITTER_NAME: GitHub Actions
-          GIT_COMMITTER_EMAIL: actions@users.noreply.github.com
+          GIT_COMMITTER_NAME: "github-actions[bot]"
+          GIT_COMMITTER_EMAIL: "41898282+github-actions[bot]@users.noreply.github.com"
 ```
