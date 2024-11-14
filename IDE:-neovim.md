@@ -20,3 +20,15 @@ This will provide inline feedback like the following:
 
 ![lsp-demo](https://user-images.githubusercontent.com/79303/205457194-1aeef7d3-93d5-48b3-81ac-837d523471af.gif)
 
+# nvim-lspconfig with Ruby LSP
+
+To set standard as the linter and formatter for Ruby files, you can use the init_options key when setting up Ruby LSP:
+
+```lua
+local lspconfig = require('lspconfig')
+lspconfig.ruby_lsp.setup({
+  init_options = {
+    formatter = 'standard',
+    linters = { 'standard' },
+  },
+})
